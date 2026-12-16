@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jayssoftwaresolution.github.io/sitemap.xml
