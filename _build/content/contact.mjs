@@ -10,9 +10,10 @@ const field = (id, label, control, { optional = false, wide = false, required = 
 export const inquiry = (H = 'h2') => {
   const sub = H === 'h2' ? 'h3' : 'h4';
   return `
-<form class="form" id="inquiry-form" data-to="${site.email}" action="mailto:${site.email}?subject=Project%20inquiry" method="post" enctype="text/plain">
+<form class="form" id="inquiry-form" data-to="${site.email}">
   <${H} id="inquiry">Project inquiry</${H}>
   <p>This form writes an email for you to review and send from your own email app. All fields are required unless marked optional.</p>
+  <noscript><p><strong>This form needs JavaScript.</strong> You can email ${emailLink()} or call ${phoneLink()} instead.</p></noscript>
   <div class="form__grid">
     ${field('name', 'Your name', '<input id="name" name="name" type="text" autocomplete="name" required data-missing="Enter your name." aria-describedby="name-err">', { required: true })}
     ${field('email', 'Email address', '<input id="email" name="email" type="email" autocomplete="email" required data-missing="Enter your email address." aria-describedby="email-err">', { required: true })}
