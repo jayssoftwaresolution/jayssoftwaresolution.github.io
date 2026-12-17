@@ -14,7 +14,7 @@ const svg = (w, h, body, { cls = '', label = '' } = {}) =>
   `<svg class="art ${cls}" viewBox="0 0 ${w} ${h}" ${label ? `role="img" aria-label="${label}"` : 'aria-hidden="true"'} focusable="false">${body}</svg>`;
 
 // Brand mark: a J beside a stack of five floors that reads as two joined S's.
-export const markPath = 'M12.5 5.5V26.5H5.5V20.5M27 5.5H17.5V10.75H27V16H17.5V21.25H27V26.5H17.5';
+export const markPath = 'M13 4.2V26.5H6V19.5M27.3 5.5H18.2V10.75H26V16H18.2V21.25H26V26.5H16.9';
 export const mark = () => `<svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="${markPath}" fill="none" stroke="currentColor" stroke-width="2.6"/></svg>`;
 
 export function hero() {

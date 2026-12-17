@@ -37,10 +37,10 @@ export const inquiry = (H = 'h2') => {
 
 export const contact = {
   path: '/contact/', title: "Contact a San Jose Software Consultant | Jay's Software Solution",
-  description: 'Discuss a software, modernization, accessibility or support project directly with the engineer who will do the work. Email, phone or project inquiry form.',
+  description: 'Discuss a software, modernization, accessibility or support project directly with the engineer who will lead the work. Email, phone or project inquiry form.',
   trail: [['/', 'Home'], ['', 'Contact']],
   get body() { return `
-${pageHero({ trail: this.trail, title: 'Let’s discuss your next software project.', lede: 'Your message goes straight to Jay Singh, the engineer who would do the work.' })}
+${pageHero({ trail: this.trail, title: 'Let’s discuss your next software project.', lede: 'Your message goes straight to Jay Singh, the engineer who would lead the work.' })}
 <section class="band band--paper"><div class="wrap split split--wide">
   ${inquiry()}
   <div class="prose">

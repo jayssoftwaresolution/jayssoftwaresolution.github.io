@@ -49,5 +49,6 @@ GitHub Pages cannot receive forms. The form checks the fields and opens a ready-
 ## Publishing rules
 
 - Publish only facts that can be proven. List no clients, certifications or registrations without evidence.
+- Jay leads every project. People who help are independent, U.S.-based and named to the client first. Never call them staff or a team.
 - Apple, Meta, Google and PayPal are prior experience, never clients.
 - Test changes using the steps in `_build/TESTING.md`.

@@ -48,8 +48,13 @@ export const modelsBand = (cls = 'band--paper') => `
 </div></section>`;
 
 export const directory = (H = 'h3') => `
-<div class="directory"><${H}>Who you will work with</${H}>
-<dl>${['First conversation', 'Architecture', 'Code', 'Testing', 'Documentation', 'Support after launch'].map((r) => `<div><dt>${r}</dt><dd>Jay Singh</dd></div>`).join('')}</dl></div>`;
+<div class="directory"><${H}>How your project is staffed</${H}>
+<dl>${[
+    ['Led by Jay Singh', 'Jay plans the work, makes the technical decisions and is your contact from start to finish.'],
+    ['More hands when needed', 'For larger projects, Jay brings in trusted independent engineers and testers, all based in the U.S.'],
+    ['No surprises', 'You will know who is joining, and what they will do, before they start.'],
+    ['One person accountable', 'Jay reviews the work and stands behind all of it.'],
+  ].map(([t, d]) => `<div><dt>${t}</dt><dd>${d}</dd></div>`).join('')}</dl></div>`;
 
 export const home = {
   path: '/', title: "Software Consulting in San Jose, CA | Jay's Software Solution",
@@ -73,7 +78,7 @@ export const home = {
     <p class="note">This is founder Jay Singh’s previous professional experience, including contract roles. These companies are not clients, partners or endorsers of Jay’s Software Solution.</p>
   </div>
   <dl class="facts">
-    <div><dt>Founder-led delivery</dt><dd>The person who scopes your project also builds it.</dd></div>
+    <div><dt>Founder-led delivery</dt><dd>The person who scopes your project also leads it.</dd></div>
     <div><dt>Direct access</dt><dd>You talk to a senior engineer, not an account manager.</dd></div>
     <div><dt>Production experience</dt><dd>Years of work on complex software that people use every day.</dd></div>
     <div><dt>Based in San Jose</dt><dd>Available to organizations in the Bay Area and remotely beyond it.</dd></div>
@@ -151,7 +156,7 @@ ${processBand()}
   <div class="stack">
     <h2>Work directly with the engineer responsible for your project.</h2>
     <p class="lede">Jaskaran (Jay) Singh is the founder and principal engineer. Jay has about a decade of professional software engineering experience, including hands-on technical leadership and maintaining production applications.</p>
-    <p>Larger firms can offer more people. This consultancy offers one accountable person in San Jose who answers your questions, does the work and stands behind it. There is no offshoring and no handoff to a junior team.</p>
+    <p>Larger firms can offer more people. This consultancy offers one accountable lead in San Jose who answers your questions, works on your project and stands behind the result. Nothing is sent offshore, and you are never passed to an account manager.</p>
     <p><a class="more" href="/about/">More about Jay and how the consultancy works</a></p>
   </div>
   ${directory()}

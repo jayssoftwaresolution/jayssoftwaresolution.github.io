@@ -175,10 +175,10 @@ a:hover { text-decoration-thickness: 2px; }
 .directory :is(h2, h3) { font-size: var(--h3); margin-bottom: 1rem; }
 .directory.stack a { color: var(--sky); }
 .directory :focus-visible { outline-color: var(--white); }
+.directory dl > div { padding: 1.125rem 0; border-bottom: 1px solid #3a5075; }
 .directory dl > div:last-child { border-bottom: 0; padding-bottom: 0; }
-.directory dl > div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1.5rem; padding: 0.6875rem 0; border-bottom: 1px solid #3a5075; }
-.directory dt { color: var(--mist); }
-.directory dd { font: 650 1.125rem/1.6 var(--display); }
+.directory dt { font: 650 1.1875rem/1.4 var(--display); letter-spacing: -0.015em; }
+.directory dd { color: var(--mist); margin-top: 0.125rem; }
 
 /* Columns of text: engagement models, benefits, questions */
 .cols { display: grid; gap: 2.5rem clamp(2rem, 4vw, 4rem); list-style-type: ""; }

@@ -169,7 +169,7 @@ export const services = [
       ['Staff training', 'Short sessions and written guides for the people who use or administer the system.'],
     ],
     approach: [['Take stock', 'A first review covers the code, access, hosting and known issues.'], ['Stabilize', 'Urgent risks such as missing backups or exposed credentials are handled first.'], ['Agree the routine', 'Scope, hours, contacts and response expectations go into a monthly agreement.'], ['Report plainly', 'A regular summary of what was done, what was found and what to plan for.']],
-    benefits: [['One accountable contact', 'You talk to the engineer who does the work.'], ['Predictable upkeep', 'Maintenance becomes a planned activity instead of an emergency.'], ['Room to plan', 'Aging parts are identified while there is still time to budget for them.']],
+    benefits: [['One accountable contact', 'You talk to the engineer who leads the work.'], ['Predictable upkeep', 'Maintenance becomes a planned activity instead of an emergency.'], ['Room to plan', 'Aging parts are identified while there is still time to budget for them.']],
     tech: ['Python', 'Django', 'JavaScript', 'TypeScript', 'SQL', 'AWS', 'Docker', 'GitHub Actions', 'Squarespace'],
     faqs: [
       ['Do you support software you did not build?', 'Yes. Support begins with a review, so both sides know the condition of the software before agreeing to terms.'],

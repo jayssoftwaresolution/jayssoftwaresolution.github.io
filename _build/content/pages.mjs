@@ -55,13 +55,13 @@ ${extras[s.slug] || ''}
   <div class="stack"><h2>Relevant technologies</h2><ul class="tags">${s.tech.map((t) => `<li>${t}</li>`).join('')}</ul></div>
   <div class="stack"><h2>Related services</h2><ul class="related">${s.related.map((r) => `<li><a class="more" href="/services/${r}/">${service(r).name}</a></li>`).join('')}</ul></div>
 </div></section>
-${closing({ title: 'Talk it through with the engineer who would do it.', text: 'Describe the system and what is getting in the way. You will hear back from Jay directly.', label: s.cta, service: s.slug })}`,
+${closing({ title: 'Talk it through with the engineer who would lead it.', text: 'Describe the system and what is getting in the way. You will hear back from Jay directly.', label: s.cta, service: s.slug })}`,
   };
 };
 
 const servicesIndex = {
   path: '/services/', title: 'Software Engineering Services | San Jose Software Consulting',
-  description: 'Software modernization, custom development, automation, AWS and DevOps, accessibility, testing, vendor transition and managed support from one senior engineer.',
+  description: 'Software modernization, custom development, automation, AWS and DevOps, accessibility, testing, vendor transition and managed support, led by a senior engineer.',
   trail: [H, ['', 'Services']],
   get body() { return `
 ${pageHero({ trail: this.trail, title: 'Software engineering services', lede: 'Eight services that cover the life of a system: building it, improving it, testing it, running it and taking it over from someone else.', actions: cta('Discuss Your Project'), art: hero() })}
@@ -93,7 +93,7 @@ ${cols([
   ], 3)}</div></section>
 <section class="band band--paper"><div class="wrap split">
   <div class="stack"><h2>Contracting information</h2><p>We publish only what is verified. We have not yet published public-sector client work, and this site does not claim any government certification, registration or set-aside status. Please confirm current registration and insurance details with us for your solicitation.</p><p class="actions"><a class="btn" href="/capabilities/">View the Capability Statement</a></p></div>
-  <dl class="rows"><div><dt>Business</dt><dd>${site.name}</dd></div><div><dt>Structure</dt><dd>Sole proprietorship. Jaskaran Singh, doing business as ${site.name}</dd></div><div><dt>Service area</dt><dd>San Jose and the Bay Area in person, and remote work beyond it</dd></div><div><dt>Contact</dt><dd>${emailLink()}<br>${phoneLink()}</dd></div></dl>
+  <dl class="rows"><div><dt>Business</dt><dd>${site.name}</dd></div><div><dt>Structure</dt><dd>Sole proprietorship. Jaskaran Singh, doing business as ${site.name}</dd></div><div><dt>Staffing</dt><dd>Led by Jay Singh. Any subcontractors are U.S.-based and identified to the agency in advance.</dd></div><div><dt>Service area</dt><dd>San Jose and the Bay Area in person, and remote work beyond it</dd></div><div><dt>Contact</dt><dd>${emailLink()}<br>${phoneLink()}</dd></div></dl>
 </div></section>`;
 
 const industryPage = (i) => {
@@ -136,17 +136,17 @@ ${closing()}`; },
 /* About */
 const about = {
   path: '/about/', title: "About Jay Singh, Founder | Jay's Software Solution",
-  description: 'Jaskaran (Jay) Singh founded Jay’s Software Solution in San Jose, CA: a one-engineer consultancy where the person you meet is the person who does the work.',
+  description: 'Jaskaran (Jay) Singh founded Jay’s Software Solution in San Jose, CA: a consultancy where the engineer you meet leads your project from start to finish.',
   trail: [H, ['', 'About']],
   get body() { return `
-${pageHero({ trail: this.trail, title: 'One engineer, fully accountable.', lede: 'Jay’s Software Solution is an independent consultancy in San Jose, California, founded and run by Jaskaran (Jay) Singh.' })}
+${pageHero({ trail: this.trail, title: 'One lead engineer, fully accountable.', lede: 'Jay’s Software Solution is an independent consultancy in San Jose, California, founded and run by Jaskaran (Jay) Singh.' })}
 <section class="band"><div class="wrap split"><div class="prose">
   <h2>Background</h2>
   <p>Jay has about 10 years of professional software engineering experience, including work at Apple, Meta, Google and PayPal, some of it in contract roles. That experience covers complex production software and hands-on technical leadership.</p>
   <p class="note">This describes previous professional experience. Those companies are not clients, partners or endorsers of Jay’s Software Solution.</p>
   <h2>Why stay small</h2>
-  <p>In a large project team, the people who sell the work, plan it and build it are often different people. Details get lost between them. Here there is nothing to hand off: the engineer who hears your problem is the one who solves it.</p>
-  <p>The limits are real too. One person can take on only so much at a time, so we agree on a realistic schedule, keep documentation current, and set projects up so another engineer could step in.</p>
+  <p>In a large project team, the people who sell the work, plan it and build it are often different people. Details get lost between them. Here the engineer who hears your problem leads the work on it until it is solved.</p>
+  <p>The limits are real too. When a project needs more capacity or a second pair of eyes, Jay brings in independent engineers and testers based in the U.S. They are not employees of the consultancy, and you will know who they are before they start. We also keep documentation current, so another engineer could step in.</p>
 </div>${directory('h2')}</div></section>
 <section class="band band--paper"><div class="wrap"><div class="head"><h2>What you can hold us to</h2></div>${cols([
     ['Plain answers', 'If a smaller fix or an off-the-shelf product would serve you better, we will say so.'],
@@ -230,7 +230,7 @@ ${pageHero({ trail: this.trail, title: 'Capability statement', lede: 'A one-page
       '<strong>Vendor transition:</strong> due diligence, knowledge transfer, continuity planning',
       '<strong>Managed support:</strong> maintenance, dependency updates, documentation, staff training'], 'ticks')}</section>
     <section><h2>Differentiators</h2>${list([
-      'Direct access to the senior engineer who does the work, with no offshoring and no handoffs',
+      'Direct access to the senior engineer who leads the work, with no offshoring',
       'Accessibility problems fixed in the code and content, never covered with an overlay',
       'Incremental delivery with regular demonstrations of working software',
       'Code, accounts and documentation kept in the agency’s control'], 'ticks')}</section>
@@ -242,6 +242,7 @@ ${pageHero({ trail: this.trail, title: 'Capability statement', lede: 'A one-page
     <div><h2>Business information</h2><dl class="rows">
       <div><dt>Legal structure</dt><dd>Sole proprietorship. Jaskaran Singh, DBA ${site.name}</dd></div>
       <div><dt>Service area</dt><dd>San Jose and the Bay Area in person; remote beyond it</dd></div>
+      <div><dt>Staffing</dt><dd>Founder-led. Any subcontractors are U.S.-based and identified in advance.</dd></div>
       <div><dt>Registrations</dt><dd>None claimed here. Contact us to confirm current status.</dd></div>
       <div><dt>Contact</dt><dd>Jay Singh, founder<br>${emailLink()}<br>${phoneLink()}</dd></div>
       <div><dt>Website</dt><dd><a href="/">jayssoftwaresolution.github.io</a></dd></div>
