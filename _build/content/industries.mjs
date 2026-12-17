@@ -53,7 +53,7 @@ export const industries = [
     ],
     sections: [
       ['Good first projects', ['A technical review of an application you rely on', 'Taking back control of a domain, hosting account or codebase', 'An accessibility assessment with the fixes included', 'Automating one report or one repeated data entry task', 'A maintenance agreement for software nobody is looking after']],
-      ['What you can expect', ['Plain explanations before technical ones', 'A written scope before work begins', 'A recommendation to buy instead of build when that is the better choice', 'Accounts and code in your company’s name', 'One person to call']],
+      ['What you can expect', ['Plain explanations before technical ones', 'A written scope before work begins', 'A recommendation to buy instead of build when that is the better choice', 'Accounts and code in your company’s name', 'One person to contact']],
     ],
     closingNote: 'Professional services firms, such as accounting, legal, design and consulting practices, often face the same problems with client intake, documents, deadlines and reporting. The same services apply.',
     questions: [

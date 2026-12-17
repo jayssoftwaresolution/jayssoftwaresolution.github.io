@@ -1,6 +1,6 @@
 // Everything that is not the homepage or the contact page.
 import { hero, details, elevations, renovation, mark } from '../art.mjs';
-import { site, cta, list, emailLink, phoneLink, barrierLink, pageHero, closing } from '../layout.mjs';
+import { site, cta, list, emailLink, barrierLink, pageHero, closing } from '../layout.mjs';
 import { services, service } from './services.mjs';
 import { industries } from './industries.mjs';
 import { processBand, modelsBand, directory, shots } from './home.mjs';
@@ -93,7 +93,7 @@ ${cols([
   ], 3)}</div></section>
 <section class="band band--paper"><div class="wrap split">
   <div class="stack"><h2>Contracting information</h2><p>We publish only what is verified. We have not yet published public-sector client work, and this site does not claim any government certification, registration or set-aside status. Please confirm current registration and insurance details with us for your solicitation.</p><p class="actions"><a class="btn" href="/capabilities/">View the Capability Statement</a></p></div>
-  <dl class="rows"><div><dt>Business</dt><dd>${site.name}</dd></div><div><dt>Structure</dt><dd>Sole proprietorship. Jaskaran Singh, doing business as ${site.name}</dd></div><div><dt>Staffing</dt><dd>Led by Jay Singh. Any subcontractors are U.S.-based and identified to the agency in advance.</dd></div><div><dt>Service area</dt><dd>San Jose and the Bay Area in person, and remote work beyond it</dd></div><div><dt>Contact</dt><dd>${emailLink()}<br>${phoneLink()}</dd></div></dl>
+  <dl class="rows"><div><dt>Business</dt><dd>${site.name}</dd></div><div><dt>Structure</dt><dd>Sole proprietorship. Jaskaran Singh, doing business as ${site.name}</dd></div><div><dt>Staffing</dt><dd>Led by Jay Singh. Any subcontractors are U.S.-based and identified to the agency in advance.</dd></div><div><dt>Service area</dt><dd>San Jose and the Bay Area in person, and remote work beyond it</dd></div><div><dt>Contact</dt><dd>${emailLink()}</dd></div></dl>
 </div></section>`;
 
 const industryPage = (i) => {
@@ -183,7 +183,7 @@ ${pageHero({ trail: this.trail, title: 'Accessibility statement', lede: 'We want
   <p>We know of no barriers on this site at the moment. This version has not yet had a full review with a screen reader. If a problem is found, it will be listed here until it is fixed.</p>
 </div><div class="directory stack"><h2>Report a barrier</h2>
   <p>Tell us which page you were on and what happened. If you can, mention the browser or assistive technology you use.</p>
-  <p>${barrierLink('Email us about a barrier')}<br>or call ${phoneLink()}.</p>
+  <p>${barrierLink('Email us about a barrier')}</p>
   <p>We will respond within 5 business days.</p></div>
 </div></section>`; },
 };
@@ -200,7 +200,7 @@ ${pageHero({ trail: this.trail, title: 'Privacy', lede: 'This site sets no cooki
   <p>The site is hosted on GitHub Pages. GitHub may log technical information, such as your IP address, for security purposes. Its practices are described in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>. Fonts, images and scripts are served from this site, not from other companies.</p>
   <h2>When you use the inquiry form</h2>
   <p>The form runs in your browser. It writes an email and opens it in your own email app. Nothing is sent until you send that email, and this website does not store what you type.</p>
-  <h2>When you email or call</h2>
+  <h2>When you email us</h2>
   <p>We use your contact details and message to reply to you and discuss your project. We do not sell them or add you to a mailing list. Email is handled by Google’s Gmail service.</p>
   <p>You can ask us to delete your correspondence by writing to ${emailLink()}. We may need to keep some records where the law or a contract requires it.</p>
   <h2>Links to other sites</h2>
@@ -244,7 +244,7 @@ ${pageHero({ trail: this.trail, title: 'Capability statement', lede: 'A one-page
       <div><dt>Service area</dt><dd>San Jose and the Bay Area in person; remote beyond it</dd></div>
       <div><dt>Staffing</dt><dd>Founder-led. Any subcontractors are U.S.-based and identified in advance.</dd></div>
       <div><dt>Registrations</dt><dd>None claimed here. Contact us to confirm current status.</dd></div>
-      <div><dt>Contact</dt><dd>Jay Singh, founder<br>${emailLink()}<br>${phoneLink()}</dd></div>
+      <div><dt>Contact</dt><dd>Jay Singh, founder<br>${emailLink()}</dd></div>
       <div><dt>Website</dt><dd><a href="/">jayssoftwaresolution.github.io</a></dd></div>
     </dl></div>
   </aside>

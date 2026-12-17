@@ -7,14 +7,11 @@ export const site = {
   url: 'https://jayssoftwaresolution.github.io',
   name: "Jay's Software Solution",
   email: 'jayjaskaransingh@gmail.com',
-  phone: '669-777-8940',
-  tel: '+16697778940',
 };
 
 export const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 export const list = (items, cls = '') => `<ul${cls ? ` class="${cls}"` : ''}>${items.map((i) => `<li>${i}</li>`).join('')}</ul>`;
 export const cta = (label, service = '') => `<a class="btn" href="/contact/${service ? `?service=${service}` : ''}">${label}</a>`;
-export const phoneLink = () => `<a href="tel:${site.tel}">${site.phone.replace(/-/g, '&#8209;')}</a>`;
 export const barrierLink = (label) => `<a href="mailto:${site.email}?subject=Accessibility%20barrier">${label}</a>`;
 export const emailLink = () => `<a href="mailto:${site.email}">${site.email}</a>`;
 
@@ -52,7 +49,7 @@ const footer = () => `
     <div class="foot__lead">
       <p class="foot__name">${mark()}<span>${site.name}</span></p>
       <p>Independent software engineering consultancy, founded and run by Jaskaran (Jay) Singh in San Jose, California.</p>
-      <p class="foot__contact">${emailLink()}<br>${phoneLink()}</p>
+      <p class="foot__contact">${emailLink()}</p>
     </div>
     <nav class="foot__nav" aria-label="Footer">
       <div><h2>Services</h2>${list(services.map((s) => `<a href="/services/${s.slug}/">${s.name}</a>`))}</div>
@@ -76,7 +73,7 @@ export const closing = ({ title = "Let's discuss your next software project.", t
 <section class="band band--blue closing"><div class="wrap closing__in"><div><h2>${title}</h2><p>${text}</p></div><p>${cta(label, service)}</p></div></section>`;
 
 const org = {
-  '@type': 'ProfessionalService', '@id': `${site.url}/#business`, name: site.name, url: `${site.url}/`, email: site.email, telephone: site.tel,
+  '@type': 'ProfessionalService', '@id': `${site.url}/#business`, name: site.name, url: `${site.url}/`, email: site.email,
   image: `${site.url}/img/og.png`, description: 'Independent, founder-led software engineering consultancy for public agencies and growing businesses.',
   address: { '@type': 'PostalAddress', addressLocality: 'San Jose', addressRegion: 'CA', addressCountry: 'US' },
   founder: { '@type': 'Person', name: 'Jaskaran Singh', alternateName: 'Jay Singh', jobTitle: 'Founder and principal engineer' },

@@ -1,5 +1,5 @@
 import { services } from './services.mjs';
-import { site, emailLink, phoneLink, pageHero } from '../layout.mjs';
+import { site, emailLink, pageHero } from '../layout.mjs';
 
 const opt = (v) => `<option>${v}</option>`;
 const field = (id, label, control, { optional = false, wide = false, required = false } = {}) =>
@@ -13,7 +13,7 @@ export const inquiry = (H = 'h2') => {
 <form class="form" id="inquiry-form" data-to="${site.email}">
   <${H} id="inquiry">Project inquiry</${H}>
   <p>This form writes an email for you to review and send from your own email app. All fields are required unless marked optional.</p>
-  <noscript><p><strong>This form needs JavaScript.</strong> You can email ${emailLink()} or call ${phoneLink()} instead.</p></noscript>
+  <noscript><p><strong>This form needs JavaScript.</strong> You can email ${emailLink()} instead.</p></noscript>
   <div class="form__grid">
     ${field('name', 'Your name', '<input id="name" name="name" type="text" autocomplete="name" required data-missing="Enter your name." aria-describedby="name-err">', { required: true })}
     ${field('email', 'Email address', '<input id="email" name="email" type="email" autocomplete="email" required data-missing="Enter your email address." aria-describedby="email-err">', { required: true })}
@@ -37,15 +37,15 @@ export const inquiry = (H = 'h2') => {
 
 export const contact = {
   path: '/contact/', title: "Contact a San Jose Software Consultant | Jay's Software Solution",
-  description: 'Discuss a software, modernization, accessibility or support project directly with the engineer who will lead the work. Email, phone or project inquiry form.',
+  description: 'Discuss a software, modernization, accessibility or support project directly with the engineer who will lead the work. Send an email or use the project inquiry form.',
   trail: [['/', 'Home'], ['', 'Contact']],
   get body() { return `
 ${pageHero({ trail: this.trail, title: 'Let’s discuss your next software project.', lede: 'Your message goes straight to Jay Singh, the engineer who would lead the work.' })}
 <section class="band band--paper"><div class="wrap split split--wide">
   ${inquiry()}
   <div class="prose">
-    <h2>Prefer to write or call?</h2>
-    <dl class="rows"><div><dt>Email</dt><dd>${emailLink()}</dd></div><div><dt>Phone</dt><dd>${phoneLink()}</dd></div><div><dt>Location</dt><dd>San Jose, California</dd></div></dl>
+    <h2>Prefer to write directly?</h2>
+    <dl class="rows"><div><dt>Email</dt><dd>${emailLink()}</dd></div><div><dt>Location</dt><dd>San Jose, California</dd></div></dl>
     <h2>What helps us answer well</h2>
     <ul><li>What the software does and who uses it</li><li>What is going wrong, or what you want to change</li><li>Any date that cannot move</li><li>Whether another vendor is involved</li></ul>
     <p>Please leave out passwords, personal records and confidential documents. If sensitive material is needed later, we will agree on a secure way to share it.</p>

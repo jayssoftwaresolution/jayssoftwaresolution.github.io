@@ -1,5 +1,5 @@
 import { hero, renovation, elevations, details } from '../art.mjs';
-import { cta, emailLink, phoneLink } from '../layout.mjs';
+import { cta, emailLink } from '../layout.mjs';
 import { services, service } from './services.mjs';
 import { inquiry } from './contact.mjs';
 
@@ -123,7 +123,7 @@ export const home = {
       ['Deployment automation', 'A release process your organization controls'],
       ['Maintenance planning', 'A prioritized plan for the months after handover'],
       ['Operational continuity', 'An agreed cutover date with a tested fallback'],
-      ['Ongoing engineering support', 'An engineer to call, if you want one'],
+      ['Ongoing engineering support', 'An engineer to turn to, if you want one'],
     ].map(([a, b]) => `<tr><th scope="row">${a}</th><td>${b}</td></tr>`).join('')}</tbody>
   </table>
 </div></section>
@@ -168,7 +168,7 @@ ${modelsBand()}
   <div class="stack">
     <h2>Let’s discuss your next software project.</h2>
     <p class="lede">Describe the situation in your own words. A rough idea is enough to begin.</p>
-    <p class="direct">${emailLink()}<br>${phoneLink()}<br>San Jose, California</p>
+    <p class="direct">${emailLink()}<br>San Jose, California</p>
   </div>
   ${inquiry('h3')}
 </div></section>`,

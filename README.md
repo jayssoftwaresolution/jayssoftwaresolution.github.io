@@ -15,7 +15,7 @@ Edit the files in `_build/`, `css/` or `js/`, then build. **Do not edit the gene
 
 | To change | Edit |
 |---|---|
-| Email, phone, header, footer, page metadata | `_build/layout.mjs` |
+| Email, header, footer, page metadata | `_build/layout.mjs` |
 | Homepage | `_build/content/home.mjs` |
 | Services | `_build/content/services.mjs` |
 | Industries | `_build/content/industries.mjs` |
