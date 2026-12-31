@@ -2,6 +2,7 @@ import { hero, renovation, elevations, details } from '../art.mjs';
 import { cta, emailLink } from '../layout.mjs';
 import { services, service } from './services.mjs';
 import { inquiry } from './contact.mjs';
+import { municipalBand } from './municipal.mjs';
 
 const featured = services.filter((s) => s.home);
 const link = (slug, label) => `<a class="more" href="/services/${slug}/">${label || service(slug).name}</a>`;
@@ -137,8 +138,10 @@ export const home = {
       ['professional', 'Professional services', 'Client intake by email, documents in too many places, and deadlines tracked in one person’s calendar.', '/services/ai-automation/', 'Automation for offices']]
     .map(([a, t, d, h, l]) => `<li>${elevations[a]()}<div class="sectors__text"><h3>${t}</h3><p>${d}</p><a class="more" href="${h}">${l}</a></div></li>`).join('')}
   </ul>
-  <p class="note">These are the industries we aim to serve. Our published client work to date is with a small business in San Jose, shown below.</p>
+  <p class="note">These are the industries we aim to serve. Our published client work to date is with a small business in San Jose. Our municipal platform, shown below, is a demonstration rather than client work.</p>
 </div></section>
+
+${municipalBand()}
 
 <section class="band" id="case-study"><div class="wrap split split--wide">
   ${shots('lazy')}

@@ -4,6 +4,7 @@ import { site, cta, list, emailLink, barrierLink, pageHero, closing } from '../l
 import { services, service } from './services.mjs';
 import { industries } from './industries.mjs';
 import { processBand, modelsBand, directory, shots } from './home.mjs';
+import { municipalBand, pineShots, studyPath, demoUrl, disclosure } from './municipal.mjs';
 
 const H = ['/', 'Home'];
 const cols = (items, n) => `<div class="cols cols--${n}">${items.map(([t, d]) => `<div><h3>${t}</h3><p>${d}</p></div>`).join('')}</div>`;
@@ -91,8 +92,9 @@ ${cols([
     ['Ownership', 'Code, accounts, domains and data held in the agency’s name.'],
     ['Progress you can see', 'Regular demonstrations of working software, tied to milestones you can verify.'],
   ], 3)}</div></section>
-<section class="band band--paper"><div class="wrap split">
-  <div class="stack"><h2>Contracting information</h2><p>We publish only what is verified. We have not yet published public-sector client work, and this site does not claim any government certification, registration or set-aside status. Please confirm current registration and insurance details with us for your solicitation.</p><p class="actions"><a class="btn" href="/capabilities/">View the Capability Statement</a></p></div>
+${municipalBand()}
+<section class="band"><div class="wrap split">
+  <div class="stack"><h2>Contracting information</h2><p>We publish only what is verified. We have not yet published public-sector client work. The municipal platform above is a demonstration, not a contract. This site does not claim any government certification, registration or set-aside status. Please confirm current registration and insurance details with us for your solicitation.</p><p class="actions"><a class="btn" href="/capabilities/">View the Capability Statement</a></p></div>
   <dl class="rows"><div><dt>Business</dt><dd>${site.name}</dd></div><div><dt>Structure</dt><dd>Sole proprietorship. Jaskaran Singh, doing business as ${site.name}</dd></div><div><dt>Staffing</dt><dd>Led by Jay Singh. Any subcontractors are U.S.-based and identified to the agency in advance.</dd></div><div><dt>Service area</dt><dd>San Jose and the Bay Area in person, and remote work beyond it</dd></div><div><dt>Contact</dt><dd>${emailLink()}</dd></div></dl>
 </div></section>`;
 
@@ -127,9 +129,10 @@ const work = {
   description: 'Client work by Jay’s Software Solution, including the Romi Indian Beauty Salon website in San Jose: design, booking, hosting and accessibility.',
   trail: [H, ['', 'Our Work']],
   get body() { return `
-${pageHero({ trail: this.trail, title: 'Our work', lede: 'We publish client work only with facts we can stand behind. That makes this a short page for now.' })}
+${pageHero({ trail: this.trail, title: 'Our work', lede: 'We publish client work only with facts we can stand behind. That makes this a short page for now: one client project and one clearly labelled demonstration.' })}
 <section class="band"><div class="wrap split split--wide">${shots()}<div class="stack"><h2>Romi Indian Beauty Salon</h2><p class="lede">A family-owned San Jose salon whose whole website we have managed since April 2022, including an accessibility review and repair in December 2026.</p><p class="actions"><a class="btn" href="/case-studies/romi-indian-beauty-salon/">Read the Salon Case Study</a></p></div></div></section>
-<section class="band band--paper"><div class="wrap split"><h2>How to judge us beyond one case study</h2>${list(['Ask Jay technical questions in the first conversation.', 'Start with a small, fixed assessment and review the written result.', 'Inspect this website. It is hand-built, tested for accessibility and free of trackers.', 'Read the <a href="/accessibility/">accessibility statement</a>, which says what was tested and what was not.'], 'bigs')}</div></section>
+<section class="band band--paper"><div class="wrap split split--wide">${pineShots('lazy')}<div class="stack"><h2>Municipal website platform (demonstration)</h2><p class="lede">A working WordPress platform for towns, cities and counties, shown on the fictional Town of Pine Valley.</p><p class="note">${disclosure}</p><p class="actions"><a class="btn" href="${studyPath}">Read the Platform Case Study</a><a class="btn btn--ghost" href="${demoUrl}">Open the Live Demo</a></p></div></div></section>
+<section class="band"><div class="wrap split"><h2>How to judge us beyond one case study</h2>${list(['Ask Jay technical questions in the first conversation.', 'Start with a small, fixed assessment and review the written result.', 'Inspect this website. It is hand-built, tested for accessibility and free of trackers.', 'Read the <a href="/accessibility/">accessibility statement</a>, which says what was tested and what was not.'], 'bigs')}</div></section>
 ${closing()}`; },
 };
 

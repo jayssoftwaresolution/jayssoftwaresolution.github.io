@@ -227,6 +227,9 @@ a:hover { text-decoration-thickness: 2px; }
 .related a { font: 650 1.25rem/1.4 var(--display); letter-spacing: -0.015em; }
 .tall h3 { margin-top: 1.5rem; }
 .story { display: grid; gap: 3rem; }
+.shot { display: grid; gap: 0.5rem; margin-block: 1.5rem; }
+.shot img { width: 100%; border: 1px solid var(--line); }
+.shot figcaption { font-size: 1rem; color: var(--soft); }
 .story > section { display: grid; gap: 0.75rem 4rem; }
 .story h2 { font-size: clamp(1.5rem, 1.3rem + 0.8vw, 2rem); }
 
